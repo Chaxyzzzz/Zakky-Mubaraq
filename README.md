@@ -1,167 +1,161 @@
  <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090B,50:171717,100:30343B&text=ZAKKY%20MUBARAQ&fontColor=FFFFFF&fontSize=46&fontAlignY=40&desc=Founder%20of%20Xodetech%20%7C%20Software%20Developer&descAlignY=60&descSize=15&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:050505,35:15171B,70:252A31,100:08090B&text=ZAKKY%20MUBARAQ&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=FOUNDER%20OF%20XODETECH%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=58&descSize=13&animation=twinkling" width="100%" />
 
   <br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=17&duration=3500&pause=1000&color=9CA3AF&center=true&vCenter=true&width=600&lines=Building+technology+with+purpose.;Turning+ideas+into+digital+products.;Exploring+software+and+innovation.;Technology%2C+thoughtfully+built." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=2800&pause=900&color=AEB7C4&center=true&vCenter=true&width=650&lines=Building+with+purpose.;Engineering+meaningful+digital+experiences.;Turning+ideas+into+technology.;Exploring+what+comes+next." alt="Animated introduction"/>
 
   <br/><br/>
 
-  <a href="https://github.com/Chaxyzzz">
-    <img src="https://img.shields.io/badge/GitHub-Chaxyzzz-18181B?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://github.com/Chaxyzzz/Visiona">
-    <img src="https://img.shields.io/badge/Featured_Project-VISIONA-18181B?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <img src="https://img.shields.io/badge/FOUNDER-XODETECH-17191D?style=for-the-badge&labelColor=08090B&color=343A44"/>
+  <img src="https://img.shields.io/badge/BASED_IN-INDONESIA-17191D?style=for-the-badge&labelColor=08090B&color=343A44"/>
 
   <br/><br/>
 
-  <h3>Technology, thoughtfully built.</h3>
-  <p>Exploring possibilities, engineering solutions, and creating meaningful digital experiences.</p>
+  <p><strong>TECHNOLOGY, THOUGHTFULLY BUILT.</strong></p>
+
+  <p>
+    Software development, digital innovation,<br/>
+    and purposeful technology solutions.
+  </p>
 
 </div>
 
-## ABOUT ME
+<br/>
 
-I'm **Zakky Mubaraq**, a software developer and founder of **Xodetech**, an independent technology brand focused on software development, digital innovation, and purposeful technology solutions.
+## INTRODUCTION
 
-My interests span software engineering, artificial intelligence, health technology, and digital product development. I enjoy transforming ideas into practical applications through thoughtful engineering, functional design, and continuous learning.
+I'm **Zakky Mubaraq**, a software developer and the founder of **Xodetech**, an independent technology brand dedicated to software development, digital innovation, and the creation of meaningful digital products.
 
-I believe technology should be useful, reliable, intuitive, and built with a clear purpose.
+My work is driven by curiosity, continuous learning, and a commitment to transforming ideas into practical technology solutions.
 
-## PROFILE OVERVIEW
+I believe that exceptional software is built through thoughtful engineering, clear purpose, refined design, and attention to detail. My goal is to develop technology that is not only functional, but also reliable, intuitive, and valuable.
 
-| Category | Information |
+## PROFILE
+
+| | |
 | :--- | :--- |
-| Name | Zakky Mubaraq |
-| Role | Software Developer |
-| Brand | Xodetech |
-| Position | Founder |
-| Location | Indonesia |
-| Interests | Software Engineering, AI, Health Technology |
-| Focus | Digital Products and Software Solutions |
-| GitHub | [@Chaxyzzz](https://github.com/Chaxyzzz) |
-| Philosophy | Technology, thoughtfully built. |
+| **Name** | Zakky Mubaraq |
+| **Username** | Chaxyzzzz |
+| **Professional Role** | Software Developer |
+| **Organization** | Xodetech |
+| **Position** | Founder |
+| **Location** | Indonesia |
+| **Primary Focus** | Software & Digital Products |
+| **Interests** | Engineering, AI & Digital Innovation |
 
 ## XODETECH
 
 <div align="center">
-  <h2>Xodetech</h2>
-  <p><strong>Technology, thoughtfully built.</strong></p>
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=15&duration=3000&pause=1000&color=9CA3AF&center=true&vCenter=true&width=500&lines=Purposeful+Digital+Solutions;Thoughtful+Software+Engineering;Ideas+Transformed+Into+Technology" alt="Xodetech"/>
+
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=25&duration=3200&pause=1200&color=E5E7EB&center=true&vCenter=true&width=500&lines=XODETECH;Technology%2C+thoughtfully+built." alt="Xodetech animated identity"/>
+
+  <p><sub>INDEPENDENT TECHNOLOGY BRAND</sub></p>
+
 </div>
 
-Xodetech is an independent technology brand founded by Zakky Mubaraq. It focuses on exploring, designing, and developing digital products and software solutions.
+**Xodetech** is an independent technology brand founded by Zakky Mubaraq, focused on exploring, designing, and developing digital products and software solutions.
 
-Our approach is built around thoughtful engineering, refined user experiences, practical functionality, and continuous innovation.
+It represents a commitment to combining technical quality, practical functionality, refined user experiences, and thoughtful innovation.
 
-| Principle | Direction |
+| PRINCIPLE | DIRECTION |
 | :--- | :--- |
-| Purpose | Solving meaningful problems |
-| Precision | Attention to engineering quality |
-| Innovation | Exploring new technologies |
-| Experience | Creating intuitive interfaces |
-| Progress | Continuous improvement |
+| Purpose | Solutions built around meaningful needs |
+| Precision | Careful engineering and attention to detail |
+| Innovation | Exploring new possibilities in technology |
+| Experience | Intuitive and consistent digital products |
+| Progress | Continuous learning and improvement |
 
-## AREAS OF INTEREST
+## AREAS OF EXPERTISE & INTEREST
 
-| Field | Focus |
+| DOMAIN | FOCUS |
 | :--- | :--- |
-| Software Development | Application architecture and implementation |
-| Artificial Intelligence | Intelligent technologies and applications |
-| Health Technology | Digital healthcare and assessment systems |
-| UI/UX Design | Interface design and user experience |
-| Web Development | Modern applications and web systems |
+| Software Engineering | Application architecture and development |
+| Artificial Intelligence | Intelligent systems and practical applications |
+| Health Technology | Digital health and assessment solutions |
+| Web Development | Modern web applications and systems |
+| UI/UX Design | Interface quality and user experience |
 | Digital Innovation | Product exploration and development |
 
-## FEATURED PROJECTS
+## SELECTED WORK
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">VISIONA</h3>
-      <p align="center"><strong>Vision Assessment & Eye Health Screening System</strong></p>
-      <p>A digital eye health screening system designed to support structured vision assessment and examination management.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Health-Technology-2563EB?style=flat-square"/>
-      </p>
-      <p align="center"><a href="https://github.com/Chaxyzzz/Visiona">Explore Project</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">DERMIA</h3>
-      <p align="center"><strong>Skin Health & Assessment System</strong></p>
-      <p>A digital skin health concept focused on structured skin assessment and accessible health technology experiences.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Digital-Health-EA8A35?style=flat-square"/>
-      </p>
-      <p align="center">Under Development</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <p><strong>Ideas developed into purposeful digital experiences.</strong></p>
+</div>
+
+| PROJECT | DESCRIPTION | STATUS |
+| :--- | :--- | :--- |
+| **DERMIA** | Skin Health & Assessment System. A digital health concept focused on structured skin assessment and accessible user experiences. | Under Development |
+
+<div align="center">
+  <a href="https://github.com/Chaxyzzzz">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</div>
 
 ## TECHNOLOGY & TOOLS
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,sqlite,git,github,vscode,figma&theme=dark&perline=5" alt="Technology Stack"/>
-
-  <br/><br/>
-  <p>Continuously exploring tools and technologies to improve development quality.</p>
-
-</div>
-
-## GITHUB STATISTICS
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Chaxyzzz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF&icon_color=60A5FA" alt="GitHub Statistics"/>
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaxyzzz&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=9CA3AF" alt="Top Languages"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,sqlite,git,github,vscode,figma&theme=dark&perline=5" alt="Technology and development tools"/>
 
   <br/><br/>
 
-  <img width="80%" src="https://streak-stats.demolab.com?user=Chaxyzzz&theme=transparent&hide_border=true&ring=60A5FA&fire=60A5FA&currStreakLabel=FFFFFF&sideLabels=9CA3AF&dates=6B7280" alt="GitHub Streak"/>
+  <p><sub>Continuously exploring technologies and improving development practices.</sub></p>
 
 </div>
 
-## CONTRIBUTION ACTIVITY
+## GITHUB PERFORMANCE
 
 <div align="center">
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chaxyzzz&bg_color=0D1117&color=9CA3AF&line=60A5FA&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Chaxyzzzz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E5E7EB&text_color=9CA3AF&icon_color=94A3B8&rank_icon=github" alt="GitHub overview"/>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chaxyzzzz&layout=compact&hide_border=true&bg_color=0D1117&title_color=E5E7EB&text_color=9CA3AF" alt="Most used languages"/>
+
+  <br/><br/>
+
+  <img width="80%" src="https://streak-stats.demolab.com?user=Chaxyzzzz&theme=transparent&hide_border=true&ring=94A3B8&fire=CBD5E1&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=64748B" alt="Contribution streak"/>
 
 </div>
 
-## DEVELOPMENT PHILOSOPHY
+## CONTRIBUTION HISTORY
 
-| Principle | Commitment |
+<div align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Chaxyzzzz&bg_color=0D1117&color=CBD5E1&line=94A3B8&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
+
+</div>
+
+## DEVELOPMENT PRINCIPLES
+
+| PRINCIPLE | COMMITMENT |
 | :--- | :--- |
-| Quality | Building reliable and maintainable solutions |
-| Simplicity | Keeping products clear and intuitive |
-| Consistency | Maintaining development standards |
-| Learning | Continuously improving technical knowledge |
-| Purpose | Creating meaningful technology |
+| Quality | Building reliable and maintainable software |
+| Clarity | Keeping systems understandable and intuitive |
+| Consistency | Maintaining standards across every project |
+| Curiosity | Exploring new knowledge and possibilities |
+| Purpose | Developing technology that provides value |
 
 ## CONNECT
 
 <div align="center">
 
-  <a href="https://github.com/Chaxyzzz">
-    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/Chaxyzzz/Visiona">
-    <img src="https://img.shields.io/badge/VISIONA-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://github.com/Chaxyzzzz">
+    <img src="https://img.shields.io/badge/GITHUB-CHAXYZZZZ-18181B?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 
   <br/><br/>
 
-  <p>Open to learning, collaboration, and meaningful technology projects.</p>
+  <p>Open to meaningful collaborations, new ideas, and opportunities to build technology.</p>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:30343B,100:09090B&height=120&section=footer" width="100%"/>
+  <br/>
 
-  <p><strong>Zakky Mubaraq · Xodetech</strong></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:08090B,45:252A31,100:050505&section=footer&animation=twinkling" width="100%"/>
+
+  <p><strong>ZAKKY MUBARAQ</strong></p>
+  <p><sub>FOUNDER OF XODETECH</sub></p>
   <p><sub>Technology, thoughtfully built.</sub></p>
 
 </div>
